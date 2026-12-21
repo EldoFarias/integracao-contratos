@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" role="img" aria-label="Do contrato assinado ao financeiro, sem digitar de novo">
+<style>
+text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,"Helvetica Neue",Arial,sans-serif}
+.t{font-size:52px;font-weight:600;letter-spacing:-1px;fill:#f2f4fa}
+.s{font-size:26px;fill:#b9c7d4}
+.k{font-size:20px;font-weight:600;fill:#5fd6d0}
+.c{fill:#12283a;stroke:#2b5468;stroke-width:2}
+.i{fill:none;stroke:#d8f3f1;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.l{fill:none;stroke:#2b5468;stroke-width:3}
+.p{fill:#5fd6d0;opacity:0}
+.v{fill:none;stroke:#5fd6d0;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+@media (prefers-reduced-motion:no-preference){
+.p{animation:p 5s linear infinite}.p2{animation-delay:2.2s}
+.v{stroke-dasharray:60;animation:v 5s ease-out infinite}.v2{animation-delay:2.2s}
+}
+@keyframes p{0%{opacity:0;transform:none}4%{opacity:1}36%{opacity:1}40%,100%{opacity:0;transform:translateX(68px)}}
+@keyframes v{0%,78%{stroke-dashoffset:0}80%{stroke-dashoffset:60}92%,100%{stroke-dashoffset:0}}
+</style>
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1622"/><stop offset="1" stop-color="#0f2c38"/></linearGradient></defs>
+<rect width="1280" height="360" rx="14" fill="url(#b)"/>
+<text class="k" x="64" y="92">Assine Bem + Conta Azul</text>
+<text class="t" x="62" y="156">Do contrato assinado</text>
+<text class="t" x="62" y="216">ao financeiro</text>
+<text class="s" x="64" y="272">Integração e portal web, sem digitar de novo</text>
+<g transform="translate(716 124)">
+<path class="l" d="M112 56H180M292 56H360"/>
+<circle class="p" cx="112" cy="56" r="7"/><circle class="p p2" cx="292" cy="56" r="7"/>
+<rect class="c" width="112" height="112" rx="20"/><path class="i" d="M36 28H64L78 42V84H36ZM46 54H68M46 68H60"/>
+<rect class="c" x="180" width="112" height="112" rx="20"/><path class="i" d="M212 80C222 48 232 48 232 66C232 84 246 58 260 62M212 90H260"/>
+<rect class="c" x="360" width="112" height="112" rx="20"/><path class="i" d="M390 84H442M398 84V60M416 84V44M434 84V30"/>
+<path class="v" d="M452 -4L462 6L480 -16"/>
+<text class="s" x="56" y="150" text-anchor="middle" style="font-size:22px">Contrato</text>
+<text class="s" x="236" y="150" text-anchor="middle" style="font-size:22px">Assinatura</text>
+<text class="s" x="416" y="150" text-anchor="middle" style="font-size:22px">Financeiro</text>
+</g></svg>

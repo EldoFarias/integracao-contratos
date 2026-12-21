@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 430" role="img" aria-label="Fluxo: o portal envia o contrato à Assine Bem, o cliente assina, a integração recebe o aviso e cria cliente e contrato no Conta Azul">
+<style>text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,"Helvetica Neue",Arial,sans-serif;text-anchor:middle}.h{font-size:20px;font-weight:600;fill:#10222e}.d{font-size:16px;fill:#3e5563}.n{font-size:15px;fill:#0b6f6b;font-weight:600}.b{fill:#fff;stroke:#b7c9d1;stroke-width:1.5}.m{fill:#e3f5f4;stroke:#2a9d97;stroke-width:1.5}.l{fill:none;stroke:#5b7583;stroke-width:2;marker-end:url(#a)}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b7583"/></marker></defs>
+<rect width="1100" height="430" rx="12" fill="#f5f9fa"/>
+<rect class="b" x="40" y="50" width="250" height="100" rx="12"/><text class="h" x="165" y="92">Portal web</text><text class="d" x="165" y="120">Escolhe o modelo e envia</text>
+<rect class="b" x="425" y="50" width="250" height="100" rx="12"/><text class="h" x="550" y="92">Assine Bem</text><text class="d" x="550" y="120">Coleta a assinatura</text>
+<rect class="b" x="810" y="50" width="250" height="100" rx="12"/><text class="h" x="935" y="92">Cliente final</text><text class="d" x="935" y="120">Assina pelo link</text>
+<rect class="m" x="425" y="270" width="250" height="110" rx="12"/><text class="h" x="550" y="315">Integração</text><text class="d" x="550" y="343">Confere, evita duplicar</text><text class="d" x="550" y="364">e tenta de novo</text>
+<rect class="b" x="810" y="275" width="250" height="100" rx="12"/><text class="h" x="935" y="317">Conta Azul</text><text class="d" x="935" y="345">Cliente e contrato criados</text>
+<path class="l" d="M290 100H423"/><text class="n" x="356" y="88">1. Envia</text>
+<path class="l" d="M675 88H808"/><text class="n" x="742" y="76">2. Link</text>
+<path class="l" d="M810 118H677"/><text class="n" x="742" y="142">3. Assina</text>
+<path class="l" d="M550 150V268"/><text class="n" x="610" y="215">4. Avisa</text>
+<path class="l" d="M675 325H808"/><text class="n" x="742" y="313">5. Cria</text>
+<path class="l" d="M425 325H165V152"/><text class="n" x="292" y="313">6. Mostra a situação</text>
+</svg>
